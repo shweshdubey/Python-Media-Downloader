@@ -41,7 +41,7 @@ For video downloads, the program selects the best available video and audio stre
 ## 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/Python-Media-Downloader.git
+git clone https://github.com/shweshd/Python-Media-Downloader.git
 ````
 
 Go into the project directory:
