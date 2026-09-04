@@ -172,7 +172,7 @@ Python-Media-Downloader/
 
 ### Main Files
 
-**`media_downloader.py`**
+**`main.py`**
 
 Contains the complete downloader application, including:
 
@@ -184,13 +184,6 @@ Contains the complete downloader application, including:
 * Progress tracking
 * Error handling
 
-**`requirements.txt`**
-
-Contains the Python dependencies required by the project.
-
-**`.gitignore`**
-
-Prevents unnecessary files such as virtual environments and downloaded media from being pushed to GitHub.
 
 ---
 
