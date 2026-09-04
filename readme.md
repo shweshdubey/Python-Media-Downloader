@@ -112,7 +112,7 @@ ffmpeg -version
 ## 5. Run the Application
 
 ```bash
-python media_downloader.py
+python main.py
 ```
 
 The program will ask for a media URL:
